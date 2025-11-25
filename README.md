@@ -1,16 +1,16 @@
-## Hi there 👋
+# compra_venta_app.py
 
-<!--
-**coldasnobody/coldasnobody** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Este proyecto es una aplicación simple de compra y venta en Python.
 
-Here are some ideas to get you started:
+## Estructura
+- `main.py`: Script principal de la aplicación.
+- `.github/copilot-instructions.md`: Instrucciones para Copilot.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Uso
+Ejecuta el script principal:
+
+```bash
+python main.py
+```
+
+¡Bienvenido a la aplicación de compra y venta!
